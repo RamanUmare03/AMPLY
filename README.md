@@ -129,7 +129,7 @@ This mechanism guarantees that:
 - **Blockchain:** Solidity, Ethereum (ERC-20 Tokens), ethers.js
 - **Authentication:** Local Google, Metamask
 - **Privacy Layer:** ZK-SNARKs (Zero-Knowledge Proofs)
-- **Data Verification:** IoT devices and Smart Meters
+- **Data Verification:** IoT devices and Smart Meters.
 
 ---
 
